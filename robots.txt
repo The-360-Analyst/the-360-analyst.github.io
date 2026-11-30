@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Keep crawlers out of non-content paths if you add them later
+# Disallow: /drafts/
+
+Sitemap: https://the-360-analyst.github.io/sitemap.xml
