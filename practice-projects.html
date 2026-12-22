@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice Projects by Role | The 360 Analyst</title>
+<meta name="description" content="Fifteen practice briefs for Business Analysts, IT Business Analysts, Product Analysts, Project Managers and Data Analysts, in three industries per role.">
+
+<link rel="canonical" href="https://the-360-analyst.github.io/">
+<meta property="og:url" content="https://the-360-analyst.github.io/">
+<link rel="icon" href="logo.png">
+<meta property="og:title" content="The 360 Analyst">
+<meta property="og:description" content="Learn the Skills. Understand the Business. Solve the Problem.">
+<meta property="og:image" content="https://the-360-analyst.github.io/banner.png">
+<meta name="theme-color" content="#ffd320"><text y=%22.9em%22 font-size=%2290%22></text></svg>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+
+<style>
+:root{--bg:#fff;--card:#fff;--ink:#000;--mute:#4a4a4a;--line:#000;--y:#ffd320;--ba:#000;--pm:#ffd320;--both:#7a7a7a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);background-image:linear-gradient(#0000000a 1px,transparent 1px),linear-gradient(90deg,#0000000a 1px,transparent 1px);background-size:28px 28px;color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+h1,h2,h3,.logo{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:var(--y);border-bottom:3px solid #000}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-size:1.9rem}
+.logo b{background:#000;color:#fff;font-weight:400;padding:2px 8px}
+.logo span{line-height:.9;font-size:1.5rem}
+nav a{margin-left:18px;text-decoration:none;font-weight:700;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:56px 0 40px}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4rem)}
+.hero h1 mark{background:var(--y);padding:0 .15em}
+.hero p{color:var(--mute);max-width:46ch;font-size:1.1rem}
+.pills{display:flex;gap:8px;margin:0 0 18px}
+.pills i{font-style:normal;border:2px solid #000;border-radius:99px;padding:2px 16px;font-weight:700;background:#fff}
+.btn{display:inline-block;padding:10px 20px;border:2px solid #000;background:#000;color:#fff;text-decoration:none;font-weight:700;margin:0 8px 8px 0}
+.btn.alt{background:var(--y);color:#000}
+.btn:hover{box-shadow:4px 4px 0 #000;transform:translate(-2px,-2px)}
+.venn{width:100%;max-width:380px;justify-self:center}
+.venn text{font-family:'Bebas Neue',Impact,sans-serif}
+.venn g{cursor:pointer}
+section{padding:36px 0}
+h2{font-size:2.4rem;margin-bottom:6px}
+.sub{color:var(--mute);margin:0 0 20px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{border:2px solid #000;background:#fff;color:#000;padding:5px 14px;border-radius:99px;cursor:pointer;font:inherit;font-size:.9rem;font-weight:600}
+.chip[aria-pressed=true]{background:#000;color:var(--y)}
+input[type=search]{flex:1;min-width:180px;padding:8px 14px;border:2px solid #000;border-radius:99px;background:#fff;color:#000;font:inherit}
+.prog{height:12px;border:2px solid #000;background:#fff;margin:14px 0 4px}
+.prog i{display:block;height:100%;width:0;background:var(--y);transition:width .3s}
+.phases{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:20px 0}
+.phase{border:2px solid #000;background:#fff;padding:10px 12px;text-align:left;cursor:pointer;color:#000;font:inherit}
+.phase b{display:block;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:1.3rem}
+.phase small{color:var(--mute)}
+.phase[aria-pressed=true]{background:var(--y);box-shadow:4px 4px 0 #000}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+details{background:#fff;border:2px solid #000;border-left:10px solid var(--c);padding:14px 16px}
+details[open]{grid-column:1/-1;box-shadow:5px 5px 0 #000}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+summary::-webkit-details-marker{display:none}
+summary h3{font-size:1.5rem}
+summary span{font-size:.75rem;font-weight:700;white-space:nowrap;border:1.5px solid #000;padding:0 8px;background:var(--c);color:var(--t)}
+.short{color:var(--mute);margin:6px 0 0;font-size:.95rem}
+.body{margin-top:12px;border-top:2px dashed #000;padding-top:12px}
+.body h4{margin:10px 0 2px;font-size:.95rem;text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:4px}
+.body p{margin:0}
+.done{margin-top:14px;display:flex;gap:8px;align-items:center;font-size:.9rem;font-weight:600}
+table{width:100%;border-collapse:collapse;background:#fff;border:2px solid #000;font-size:.95rem}
+th,td{padding:10px 12px;border:1px solid #000;text-align:left;vertical-align:top}
+th{background:#000;color:var(--y)}
+.tw{overflow-x:auto}
+.empty{padding:24px;border:2px dashed #000;background:#fff}
+.connect{background:var(--y);border-top:3px solid #000;border-bottom:3px solid #000}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.links a{display:block;background:#fff;border:2px solid #000;padding:12px 16px;text-decoration:none;font-weight:700}
+.links a small{display:block;font-weight:400;color:var(--mute)}
+.links a:hover{background:#000;color:var(--y)}
+.links a:hover small{color:#fff}
+footer{background:#000;color:#fff;padding:24px 0;font-size:.9rem}
+footer a{color:var(--y)}
+.eyebrow{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin:0 0 10px}
+.panel{background:#fff;border:2px solid #000;padding:18px 20px;margin-top:12px}.panel h4{margin:14px 0 4px;text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:4px}.panel ul{margin:4px 0;padding-left:20px}.panel table{margin:6px 0;font-size:.88rem}
+.flow i{font-style:normal;display:inline-block;background:var(--y);border:2px solid #000;padding:0 8px;margin:2px 0}
+.note{border-left:6px solid var(--y);background:#fff;padding:8px 14px;margin:0 0 16px;border-top:1px solid #000;border-right:1px solid #000;border-bottom:1px solid #000}
+.card{background:#fff;border:2px solid #000;padding:14px 16px}.card h3{font-size:1.4rem}.card p{margin:4px 0;font-size:.92rem}.card .btn{padding:6px 12px;font-size:.85rem;margin:8px 6px 0 0;cursor:pointer;font-family:inherit}
+.res button.go{display:block;width:100%;text-align:left;background:#fff;border:2px solid #000;padding:8px 12px;margin-top:6px;cursor:pointer;font:inherit}.res button.go:hover{background:var(--y)}.res small{color:var(--mute)}
+fieldset{border:2px solid #000;background:#fff;margin:0 0 10px;padding:10px 14px}legend{font-weight:700;padding:0 6px}fieldset label{display:block;padding:2px 0}.fb{font-weight:600;margin:6px 0 0}.ok{color:#0a6b2d}.bad{color:#a30000}
+.dg{display:block;width:100%;max-width:780px;height:auto;margin:8px 0;background:#fff;border:1px solid #D8E0E7}.tn{font-size:.85rem;border-left:5px solid var(--y);padding:4px 10px;background:#fafafa;margin-top:10px!important}.fg{margin:8px 0}.fg img{display:block;width:100%;max-width:900px;height:auto;border:1px solid #D8E0E7}.fg figcaption{font-size:.85rem;color:var(--mute);margin-top:4px}@media(max-width:760px){.hero{grid-template-columns:1fr}.phases{grid-template-columns:1fr 1fr}nav{display:flex;flex-wrap:wrap;width:100%;gap:2px 14px}nav a{margin-left:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.btn:hover{transform:none}}
+
+.eco-mid{background:#F8F9FA;border-top:3px solid #FFC900;padding:72px 0;color:#171C24}
+.eco-mid .in{max-width:1100px;margin:0 auto;padding:0 20px}
+.eco-mid .ey{font-size:.78rem;font-weight:700;letter-spacing:.14em;margin:0 0 8px;color:#171717}
+.eco-mid h2{margin:0 0 10px;font-size:clamp(1.6rem,3.2vw,2.2rem);color:#171717}
+.eco-mid .sub{margin:0 0 26px;color:#444;max-width:70ch}
+.eco-mid .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.eco-mid .card{display:flex;flex-direction:column;gap:.6rem;padding:24px;background:#fff;border:1px solid #DCE4EC;border-radius:12px;color:inherit;text-decoration:none}
+.eco-mid .card strong{font-size:1.2rem;color:#171717}
+.eco-mid .card span{color:#444;font-size:.95rem}
+.eco-mid .card em{font-style:normal;font-weight:700;color:#2160A5}
+.eco-mid .card:hover,.eco-mid .card:focus-visible{border-color:#2160A5;outline:2px solid #2160A5;outline-offset:2px}
+@media(max-width:700px){.eco-mid .grid{grid-template-columns:1fr}}
+
+.pp .hero-p{padding:96px 0 72px;border-bottom:1px solid var(--k)}
+.pp .hero-p h1{font-size:clamp(2.5rem,5.4vw,5rem);max-width:16ch;line-height:1.02;letter-spacing:-.04em;font-weight:700}
+.pp .hero-p p{margin-top:26px;max-width:62ch;font-size:1.2rem;color:#333}
+.pp .bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.pp .chipb{font:600 .9rem Manrope,sans-serif;border:1px solid var(--k);background:var(--w);color:var(--k);padding:7px 18px;text-decoration:none}
+.pp .chipb:hover{background:var(--y)}
+.pp .tg{display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid var(--line);background:var(--w)}
+.pp .tg details{padding:26px 28px;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.pp .tg details[open]{box-shadow:inset 4px 0 0 var(--y)}
+.pp .tg summary{list-style:none;cursor:pointer}
+.pp .tg summary::-webkit-details-marker{display:none}
+.pp .tg summary h3{font-size:1.25rem;margin-top:14px}
+.pp .tg .short{margin-top:6px;font-size:.95rem;color:#555;font-weight:500}
+.pp .tg .tagd{background:var(--y);color:var(--k)}
+.pp .tg .body h4{font-size:.85rem;font-weight:800;margin:18px 0 6px}
+.pp .tg .body p{color:#444;font-size:.98rem}
+.pp .tg .body h4:first-child{margin-top:16px}
+.pp .tg summary::after{content:"+";float:right;font-size:1.4rem;font-weight:500}
+.pp .tg details[open] summary::after{content:"\2013"}
+@media(max-width:960px){.pp .tg{grid-template-columns:1fr}.pp .tg details{border-right:0}}
+.pp .tagd{display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px}
+.pp .next{margin:0;padding:72px 0;background:var(--k);color:var(--w)}
+.pp .next h2{color:var(--w)}
+.pp .next p{color:#bbb;margin-top:14px;max-width:60ch}
+.pp .next .btn{background:var(--y);border-color:var(--y);color:var(--k);margin-top:26px}
+</style>
+</head>
+<body class="pp">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="logo" href="index.html#top" aria-label="The 360 Analyst home"><b>360</b><span>THE<br>ANALYST</span></a><nav aria-label="Primary"><a href="index.html#learn">Learn</a><a href="index.html#cases">Case study</a><a href="index.html#resources">Resources</a><a href="index.html#compare">BA vs PM</a><a href="index.html#career">Career Hub</a><a href="index.html#about">About</a><a href="our-ecosystem.html">Our Ecosystem</a><a href="practice-projects.html" aria-current="page">Practice Projects</a></nav></div></header>
+<main id="main" tabindex="-1">
+<div class="in-w hero-p">
+<h1>Practice projects, one role at a time.</h1>
+<p>Fifteen practice briefs for The 360 Analyst learners. Each role has three projects set in three different industries. Pick the role you are working toward, then the industry that interests you most. Each brief can be worked end to end using the six-phase method from the BrightBasket Reverse Logistics Reset project.</p>
+<div class="bar"><a class="chipb" href="#r0">Business Analyst</a><a class="chipb" href="#r1">IT Business Analyst</a><a class="chipb" href="#r2">Product Analyst</a><a class="chipb" href="#r3">Project Manager</a><a class="chipb" href="#r4">Data Analyst</a></div>
+</div>
+<section id="r0" class="gray"><div class="in-w">
+<div class="head"><h2>Business Analyst</h2><p>Process and requirements work. You map how work moves today, find where it stalls, and define what should change.</p></div>
+<div class="tg"><details><summary><div><span class="tagd">Beginner</span><h3>Recovering abandoned loan applications</h3><p class="short">Fintech, buy-now-pay-later</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Nearly six in ten shoppers start a loan application and never finish it. The credit check asks for documents at the wrong step, and the reason is unclear to the applicant.</p><h4>Key techniques</h4><p>Stakeholder mapping, AS-IS mapping, problem statement, acceptance criteria</p><h4>Deliverable</h4><p>AS-IS journey map, a problem statement and a set of acceptance criteria for a revised application flow.</p></div></details><details><summary><div><span class="tagd">Intermediate</span><h3>Cutting failed last-mile deliveries</h3><p class="short">Logistics and courier services</p></div></summary>
+<div class="body"><h4>The problem</h4><p>One in five parcels returns to the depot after a failed first attempt. Drivers, dispatch and customers each hold part of the picture, and no one owns the reattempt decision.</p><h4>Key techniques</h4><p>Observation, value stream mapping, swimlane diagram, MoSCoW</p><h4>Deliverable</h4><p>Swimlane diagram of the current delivery exception process and a prioritised list of process changes.</p></div></details><details><summary><div><span class="tagd">Intermediate</span><h3>Standardising group bookings for a hotel chain</h3><p class="short">Hospitality</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Group bookings of 15 or more rooms arrive by email in six different formats. Each property re-keys them into a separate system, so room blocks are often double-booked or released too early.</p><h4>Key techniques</h4><p>Requirements workshop, business case, TO-BE process, BPMN</p><h4>Deliverable</h4><p>A BPMN model of the target booking process and a business case comparing the options.</p></div></details></div>
+</div></section>
+<section id="r1" class=""><div class="in-w">
+<div class="head"><h2>IT Business Analyst</h2><p>Systems work. You translate business needs into requirements a development team can build, test and trace.</p></div>
+<div class="tg"><details><summary><div><span class="tagd">Intermediate</span><h3>Booking and onboarding patients at a multi-clinic group</h3><p class="short">Healthcare</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Patients book through phone, walk-in and an old web form. Front desks cannot see a clinic&#x27;s full schedule, and new patients re-enter the same details at every visit.</p><h4>Key techniques</h4><p>Stakeholder onion, user stories, non-functional requirements, traceability matrix</p><h4>Deliverable</h4><p>User stories with acceptance criteria, non-functional requirements for privacy and uptime, and a traceability matrix.</p></div></details><details><summary><div><span class="tagd">Advanced</span><h3>Speeding up identity checks for new bank customers</h3><p class="short">Banking and compliance</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Know-your-customer checks take five days on average. Compliance wants every document verified, but operations staff re-check documents that the system has already passed.</p><h4>Key techniques</h4><p>Requirements workshop, MoSCoW, UAT test cases, defect triage</p><h4>Deliverable</h4><p>A prioritised requirements set for a verification workflow, with UAT test cases covering the compliance rules.</p></div></details><details><summary><div><span class="tagd">Intermediate</span><h3>Clearing the backlog for online civic certificates</h3><p class="short">Public sector and government services</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Residents apply online for birth and address certificates, but each application is printed and passed between three offices. Average turnaround has grown to 26 days.</p><h4>Key techniques</h4><p>Observation, AS-IS and TO-BE mapping, RACI, benefits tracking</p><h4>Deliverable</h4><p>A RACI matrix for the certificate process and a requirements list for digital hand-offs, with a baseline for benefits tracking.</p></div></details></div>
+</div></section>
+<section id="r2" class="gray"><div class="in-w">
+<div class="head"><h2>Product Analyst</h2><p>Product and behaviour work. You use funnels, cohorts and user feedback to explain why people act, then recommend what to test.</p></div>
+<div class="tg"><details><summary><div><span class="tagd">Beginner</span><h3>Why free trials stop converting</h3><p class="short">B2B software (SaaS)</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Trial sign-ups rose this quarter, but paid conversion fell from 14 percent to 9 percent. Most trials stop after day four, before the reporting feature is used.</p><h4>Key techniques</h4><p>Problem statement, 5 Whys, empathy mapping, MoSCoW</p><h4>Deliverable</h4><p>A problem statement, a 5 Whys root cause analysis and a prioritised list of three experiments.</p></div></details><details><summary><div><span class="tagd">Intermediate</span><h3>Explaining low completion on a skills course</h3><p class="short">Education technology</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Only 22 percent of enrolled learners finish a course. Completion is higher among learners who join a live session in week one, but the course team has no clear reason why.</p><h4>Key techniques</h4><p>Cohort analysis, empathy mapping, user interviews, retrospective</p><h4>Deliverable</h4><p>A cohort analysis summary, an empathy map of learners who dropped out and a recommendation for an onboarding change.</p></div></details><details><summary><div><span class="tagd">Advanced</span><h3>Keeping new users past their second week</h3><p class="short">Consumer mobile app, fitness</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Day-one retention is healthy at 48 percent, but only 12 percent of users are still active by week two. The team has three competing ideas for fixing it, and each would take a full sprint.</p><h4>Key techniques</h4><p>Retention curves, funnel analysis, business case, benefits tracking</p><h4>Deliverable</h4><p>A retention analysis, a business case comparing the three ideas and a benefits tracking plan for the chosen one.</p></div></details></div>
+</div></section>
+<section id="r3" class=""><div class="in-w">
+<div class="head"><h2>Project Manager</h2><p>Delivery work. You plan, staff, track risk and decide when something is ready to launch.</p></div>
+<div class="tg"><details><summary><div><span class="tagd">Intermediate</span><h3>Recovering a delayed site handover</h3><p class="short">Construction and real estate</p></div></summary>
+<div class="body"><h4>The problem</h4><p>A residential tower is six weeks behind its handover date. Electrical, interiors and the sales team each report different completion dates, and buyers are asking for updates.</p><h4>Key techniques</h4><p>RACI, risk register, communication plan, stakeholder mapping</p><h4>Deliverable</h4><p>A recovery plan with a RACI matrix, a risk register and a communication plan for buyers and contractors.</p></div></details><details><summary><div><span class="tagd">Advanced</span><h3>Rolling out maintenance scheduling in a plant</h3><p class="short">Manufacturing</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Three plants will move from paper maintenance logs to a new scheduling system. Engineers distrust the change, and one plant has already had an unplanned shutdown during an earlier pilot.</p><h4>Key techniques</h4><p>Stakeholder onion, phased rollout plan, go-live checklist, benefits tracking</p><h4>Deliverable</h4><p>A phased rollout plan, a go/no-go checklist for each plant and a benefits scorecard tracking downtime.</p></div></details><details><summary><div><span class="tagd">Beginner</span><h3>Launching a student fee system before term starts</h3><p class="short">Higher education</p></div></summary>
+<div class="body"><h4>The problem</h4><p>A university must replace its fee collection system within eight weeks, before the admissions intake. Finance and IT disagree on the testing window, and the vendor has delivered only part of the work.</p><h4>Key techniques</h4><p>Project charter, schedule baseline, risk log, retrospective</p><h4>Deliverable</h4><p>A project charter, a schedule baseline with the testing window agreed and a risk log with mitigation owners.</p></div></details></div>
+</div></section>
+<section id="r4" class="gray"><div class="in-w">
+<div class="head"><h2>Data Analyst</h2><p>Evidence work. You clean, explore and analyse data to answer a business question, then show the result clearly.</p></div>
+<div class="tg"><details><summary><div><span class="tagd">Beginner</span><h3>Finding why orders get cancelled</h3><p class="short">Food delivery</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Cancellations rose 3 points in one quarter. The reasons are recorded in free text, and restaurant, rider and customer cancellations are logged in the same field.</p><h4>Key techniques</h4><p>Data profiling, segmentation, root cause analysis, dashboard requirements</p><h4>Deliverable</h4><p>A cleaned cancellation dataset, a segmented analysis by cause and a one-page dashboard specification.</p></div></details><details><summary><div><span class="tagd">Intermediate</span><h3>Improving stock-out forecasts for fast-moving items</h3><p class="short">Quick commerce and grocery retail</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Top-selling items run out at dark stores on weekends, while slow items fill shelves. Forecasts are set by hand per store and have never been measured for accuracy.</p><h4>Key techniques</h4><p>Descriptive statistics, forecast accuracy metrics, seasonality, validation</p><h4>Deliverable</h4><p>A forecast accuracy report comparing current and proposed methods, with the weekend stock-out pattern explained.</p></div></details><details><summary><div><span class="tagd">Advanced</span><h3>Explaining slow insurance claim settlements</h3><p class="short">General insurance</p></div></summary>
+<div class="body"><h4>The problem</h4><p>Motor claims average 19 days to settle against a target of 10. Most of the delay sits in a few claims, and the team suspects one region and one assessor pool, but has not tested it.</p><h4>Key techniques</h4><p>Outlier detection, hypothesis testing, process mining, benefits scorecard</p><h4>Deliverable</h4><p>An outlier analysis, a hypothesis test on the regional gap and a scorecard for tracking settlement time after changes.</p></div></details></div>
+</div></section>
+
+<section class="next"><div class="in-w">
+<h2>Ready to start one?</h2>
+<p>Open the learner guide for the BrightBasket Reverse Logistics Reset project to see the six-phase method in full.</p>
+<a class="btn" href="index.html#learn">Back to the learning hub</a>
+</div></section>
+</main>
+<footer><div class="wrap">The 360 Analyst. Study notes for learning, not a replacement for the official BABOK or PMBOK guides.<br><a href="https://www.instagram.com/the360analyst/">Instagram</a> | <a href="https://www.linkedin.com/company/the-360-analyst">LinkedIn</a> | <a href="https://www.youtube.com/@360Analyst">YouTube</a> | <a href="https://topmate.io/the360analyst">Topmate</a></div></footer>
+</body>
+</html>
